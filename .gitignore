@@ -1,0 +1,19 @@
+# Ignore python cache files
+__pycache__/
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info/
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore generated data
+data/frames/
+data/annotated_frames/
+data/classified_frames/
+
+# Ignore trained models
+models/

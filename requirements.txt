@@ -1,0 +1,8 @@
+# This file will contain the python dependencies.
+# We will add them as we go.
+# For now, we know we will need opencv and a face detection library.
+
+opencv-python
+mtcnn
+tensorflow-cpu
+scikit-learn
