@@ -1,0 +1,16 @@
+{
+  "person_name": "Person1",
+  "model_types": [
+    "svm",
+    "neural_network",
+    "tflite"
+  ],
+  "face_encoding_dim": 128,
+  "num_classes": 2,
+  "class_names": [
+    "Person1",
+    "unknown"
+  ],
+  "training_samples": 2344,
+  "created_date": "1757529267.72454"
+}
